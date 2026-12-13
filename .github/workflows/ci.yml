@@ -7,6 +7,9 @@ on:
 
 # Pinned by SHA per the estate's one-pin-per-action gate.
 # python-kit: locked uv install → ruff → pyright → pytest
+permissions:
+  contents: read
+
 jobs:
   quality:
     uses: WyattAu/engineering-standards/.github/workflows/python-kit.yml@94e8e9175a7be7cff20b538a3d7e0a48522175e7
