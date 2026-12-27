@@ -57,3 +57,15 @@ detonate-mcp/
 uv run pytest                    # 18 tests
 uv run python -m detonate_mcp.server   # starts the stdio MCP server
 ```
+
+## Where the truth lives
+
+| Concern | File |
+|---|---|
+| Contract, threat model honesty, architecture | `README.md` |
+| Package definition | `pyproject.toml` |
+| Safety core | `src/detonate_mcp/core.py` |
+| Command runner | `src/detonate_mcp/runner.py` |
+| MCP server wiring | `src/detonate_mcp/server.py` |
+| Safety acceptance tests | `tests/test_core_safety.py` |
+| Runner tests | `tests/test_runner.py` |

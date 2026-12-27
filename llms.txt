@@ -1,0 +1,11 @@
+# detonate-mcp
+
+> MCP server: run unknown binaries in a maximum-hardening container. The safety profile is enforced server-side and cannot be parameterized away by tool arguments.
+
+- [README.md](README.md)
+- [pyproject.toml](pyproject.toml)
+- [core.py](src/detonate_mcp/core.py)
+- [runner.py](src/detonate_mcp/runner.py)
+- [server.py](src/detonate_mcp/server.py)
+- [test_core_safety.py](tests/test_core_safety.py)
+- [test_runner.py](tests/test_runner.py)
